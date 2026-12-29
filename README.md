@@ -1,5 +1,11 @@
 # SPY Premium Conviction
 
+[![make.fun · predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/Bounty-Hunter99/spy-premium-conviction/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/Bounty-Hunter99/spy-premium-conviction/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+
+Bounty: https://make.fun/bounty/predicted-options-all-week-01
+
 Live options bot for the make.fun race `predicted-options-all-week-01`
 (fee $0, pot $100, 25 paid, deadline 2027-01-04 21:30 UTC), trading a
 fresh predicted.gg agent bound through `PREDICTED.json`.
